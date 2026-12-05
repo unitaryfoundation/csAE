@@ -1,0 +1,14 @@
+{
+  "algorithm_name": "PV-ReSteer4R (Posterior-Variance Re-Steered 4-Round QAE)",
+  "track": "semi-adaptive",
+  "authors": [
+    "Mizar-107"
+  ],
+  "github_handle": "Mizar-107",
+  "affiliation": "Independent",
+  "paper_url": null,
+  "pr_number": null,
+  "description": "Four-round parallel-batch semi-adaptive amplitude estimation using a lean r=1.48 top-down Round-1 bootstrap ladder up to nmax/1.55^2, an adaptive Round-2 steered bridge near nmax/1.55 with cost-weighted Bhattacharyya rival-killer shots, a two-stage Round-3/Round-4 top-depth payoff that feeds back observed local posterior amplitude variance to equalize precision across amplitudes and re-steers Round 4 onto the complementary opposite slope, and a 41-point local Bayesian posterior centroid readout.",
+  "date": "2026-12-05",
+  "entrypoint": "submission.py:PVReSteer4RSubmission"
+}
