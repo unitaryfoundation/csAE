@@ -1,0 +1,14 @@
+{
+  "algorithm_name": "Log-density QAE with two posterior windows",
+  "track": "non-adaptive",
+  "authors": [
+    "lyjlcbhtq"
+  ],
+  "github_handle": "lyjlcbhtq",
+  "affiliation": "Independent",
+  "paper_url": null,
+  "pr_number": null,
+  "description": "One parallel round with depths from a continuous density on log odd harmonics. Readout maximizes a weighted sum of posterior masses at two amplitude-error radii. OpenAI Codex designed and tested the algorithm for this participant.",
+  "date": "2026-12-13",
+  "entrypoint": "submission.py:LogDensityMassAE"
+}
