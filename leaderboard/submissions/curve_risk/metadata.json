@@ -1,0 +1,14 @@
+{
+  "algorithm_name": "Posterior interval steering with remote fringe discrimination",
+  "track": "adaptive-variable",
+  "authors": [
+    "Yihao WANG"
+  ],
+  "github_handle": "WangYihao-Nik",
+  "affiliation": "School of Economics and Management, Tsinghua University",
+  "paper_url": null,
+  "pr_number": null,
+  "description": "A shrinking angular grid tracks the posterior under a uniform amplitude prior. Depth choices alternate between variance reduction, probes separating distant aliases, and local phase steering. The stopping rule controls a credible interval in amplitude.",
+  "date": "2026-12-30",
+  "entrypoint": "submission.py:CurveRisk"
+}
