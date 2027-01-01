@@ -1,0 +1,14 @@
+{
+  "algorithm_name": "Adaptive Credible Mass",
+  "track": "adaptive-variable",
+  "authors": [
+    "Natsuki Yamaguchi"
+  ],
+  "github_handle": "CYBELYSIA",
+  "affiliation": "Copull",
+  "paper_url": "https://github.com/copull-ai/proofs/tree/da712ac6400df9f794ca969e9173963012bf34e9/certificates/qae-chebyshev-fisher-lower-bound",
+  "pr_number": null,
+  "description": "Adaptive amplitude estimation with cost-weighted posterior affinity reduction, a uniform amplitude prior and a two-radius credible interval stopping rule.",
+  "date": "2027-01-01",
+  "entrypoint": "submission.py:AdaptiveCredibleMass"
+}
