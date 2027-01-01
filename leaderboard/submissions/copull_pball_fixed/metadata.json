@@ -1,0 +1,14 @@
+{
+  "algorithm_name": "Fixed Budget Credible Mass",
+  "track": "adaptive-fixed-budget",
+  "authors": [
+    "Natsuki Yamaguchi"
+  ],
+  "github_handle": "CYBELYSIA",
+  "affiliation": "Copull",
+  "paper_url": "https://github.com/copull-ai/proofs/tree/da712ac6400df9f794ca969e9173963012bf34e9/certificates/qae-chebyshev-fisher-lower-bound",
+  "pr_number": null,
+  "description": "Adaptive amplitude estimation at a deterministic query budget with likelihood affinity steering and a terminal probe pair chosen by expected interval coverage.",
+  "date": "2027-01-01",
+  "entrypoint": "submission.py:FixedCredibleMass"
+}
