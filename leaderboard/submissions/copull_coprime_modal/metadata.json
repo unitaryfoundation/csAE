@@ -1,0 +1,14 @@
+{
+  "algorithm_name": "Coprime Modal Intervals",
+  "track": "non-adaptive",
+  "authors": [
+    "Natsuki Yamaguchi"
+  ],
+  "github_handle": "CYBELYSIA",
+  "affiliation": "Copull",
+  "paper_url": "https://github.com/copull-ai/proofs/tree/da712ac6400df9f794ca969e9173963012bf34e9/certificates/qae-chebyshev-fisher-lower-bound",
+  "pr_number": null,
+  "description": "Single-round amplitude estimation with full-depth odd-degree probes, coarse likelihood screening and a vectorized two-radius posterior coverage estimator.",
+  "date": "2027-01-01",
+  "entrypoint": "submission.py:ModalIntervals"
+}
