@@ -1,0 +1,14 @@
+{
+  "algorithm_name": "Batched Credible Mass",
+  "track": "semi-adaptive",
+  "authors": [
+    "Natsuki Yamaguchi"
+  ],
+  "github_handle": "CYBELYSIA",
+  "affiliation": "Copull",
+  "paper_url": "https://github.com/copull-ai/proofs/tree/da712ac6400df9f794ca969e9173963012bf34e9/certificates/qae-chebyshev-fisher-lower-bound",
+  "pr_number": null,
+  "description": "Four-round amplitude estimation by conditional posterior affinity reduction, parallel probe selection and expected credible interval coverage per query.",
+  "date": "2027-01-01",
+  "entrypoint": "submission.py:BatchedCredibleMass"
+}
